@@ -1,0 +1,104 @@
+.education {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.education .section-icon {
+    color: #059669;
+}
+
+.education .edit-btn {
+    color: #059669;
+}
+
+.education .edit-btn:hover {
+    color: #047857;
+}
+
+.education .btn-primary {
+    background-color: #059669;
+}
+
+.education .btn-primary:hover {
+    background-color: #047857;
+}
+
+.add-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    background-color: #059669;
+    color: white;
+    padding: 0.5rem 0.75rem;
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+    background-color: #047857;
+}
+
+.entries-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.entry-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    position: relative;
+}
+
+.remove-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: none;
+    border: none;
+    color: #dc2626;
+    cursor: pointer;
+    padding: 0.25rem;
+}
+
+.remove-btn:hover {
+    color: #991b1b;
+}
+
+.education-display {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.education-item {
+    border-left: 4px solid #059669;
+    padding-left: 1rem;
+}
+
+.education-item h3 {
+    font-weight: 500;
+    color: #111827;
+    margin: 0 0 0.25rem 0;
+}
+
+.education-item p {
+    color: #374151;
+    margin: 0 0 0.25rem 0;
+}
+
+.education-item .date {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.no-data {
+    color: #6b7280;
+    font-style: italic;
+}

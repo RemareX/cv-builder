@@ -1,0 +1,70 @@
+.experience {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.experience .section-icon {
+    color: #7c3aed;
+}
+
+.experience .edit-btn {
+    color: #7c3aed;
+}
+
+.experience .edit-btn:hover {
+    color: #6d28d9;
+}
+
+.experience .btn-primary {
+    background-color: #7c3aed;
+}
+
+.experience .btn-primary:hover {
+    background-color: #6d28d9;
+}
+
+.experience .add-btn {
+    background-color: #7c3aed;
+}
+
+.experience .add-btn:hover {
+    background-color: #6d28d9;
+}
+
+.experience-display {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.experience-item {
+    border-left: 4px solid #7c3aed;
+    padding-left: 1rem;
+}
+
+.experience-item h3 {
+    font-weight: 500;
+    color: #111827;
+    margin: 0 0 0.25rem 0;
+}
+
+.experience-item .company {
+    color: #374151;
+    font-weight: 500;
+    margin: 0 0 0.25rem 0;
+}
+
+.experience-item .date {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin: 0 0 0.5rem 0;
+}
+
+.experience-item .responsibilities {
+    color: #6b7280;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
